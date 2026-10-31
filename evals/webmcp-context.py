@@ -71,6 +71,8 @@ def main():
             # isolation and the Chrome executable, never WebMCP launch flags.
             wrapper.write_text('''#!/usr/bin/env python3
 import json, os, subprocess, sys
+import utils.transport
+import utils.session
 env = os.environ.copy()
 env['AGENT_BROWSER_SOCKET_DIR'] = %r
 env['AGENT_BROWSER_EXECUTABLE_PATH'] = %r
